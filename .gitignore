@@ -1,0 +1,17 @@
+# Maxfiy ma'lumotlar — GitHub'ga yuklanmaydi
+.env
+.env.*
+!.env.example
+
+# Vercel
+.vercel
+
+# Node
+node_modules/
+npm-debug.log*
+
+# OS / muharrir
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

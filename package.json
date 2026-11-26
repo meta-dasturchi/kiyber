@@ -1,0 +1,14 @@
+{
+  "name": "kiyber-uz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "KIYBER.UZ — kompyuterlar internet-do'koni (HTML/CSS/JS + Vercel Serverless + Telegram Bot)",
+  "scripts": {
+    "dev": "vercel dev",
+    "check": "node -e \"const d=require('./products.js');console.log('Mahsulotlar:',d.PRODUCTS.length)\""
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}
